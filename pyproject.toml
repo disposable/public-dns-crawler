@@ -26,9 +26,10 @@ classifiers = [
   "Topic :: System :: Networking",
 ]
 dependencies = [
-  "aioquic>=1.2,<2",
-  "dnspython>=2.7",
-  "duckdb>=1.5.4",
+  "aioquic>=1.9.2,<2",
+  "certifi>=2026.10.18",
+  "dnspython>=2.9.2",
+  "duckdb>=1.5.6,<2",
   "httpx[http2]>=0.28.1",
   "pyright>=1.1.410",
 ]
@@ -79,6 +80,7 @@ quote-style = "double"
 addopts = "-ra --strict-config --strict-markers"
 testpaths = ["tests"]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "fixture-scope"
 markers = [
   "integration: starts local DNS/DoH fixtures",
   "network: touches the public network and is not for required CI",
